@@ -489,6 +489,26 @@ html{background:var(--paper)}
 .ex:hover,.ex:focus-visible{transform:translateY(-2px);box-shadow:0 14px 28px -18px rgba(0,0,0,.4)}
 .ex:hover i{transform:translateX(5px)}
 @media (max-width:760px){.explore{grid-template-columns:1fr}}
+/* ===== Compact layout: tighter spacing for hero, explore row, stat tiles and cards ===== */
+:root{--gap:12px}
+.view{padding:16px 0 44px}
+.t{padding:18px}
+.sec-h{margin-bottom:12px}
+.intro{padding:clamp(18px,2.4vw,30px);gap:clamp(18px,2.6vw,34px)}
+.avatar{width:clamp(130px,15vw,200px)}
+.intro h1{margin:10px 0 6px}
+.intro .bio{margin-top:6px;line-height:1.5}
+.orgs{margin-top:12px}
+.orgs small{margin-bottom:5px}
+.ex{padding:13px 20px}
+.ex b{font-size:1.25rem;line-height:1.15}
+.ex em{font-size:.875rem}
+.stats .stat{padding:15px 18px;gap:8px}
+.stat span{margin-top:4px}
+.stat .dt,.stat .mini,.brk{padding-top:7px}
+.brk{gap:3px}
+.card{padding:16px;min-height:170px}
+@media (max-width:760px){.avatar{width:110px}}
 </style>
 </head>
 <body>
